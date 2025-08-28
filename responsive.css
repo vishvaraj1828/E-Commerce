@@ -1,0 +1,83 @@
+@media(max-width:1024px)
+{
+   .about-section .about-us{
+   flex-direction: column;
+} 
+}
+@media(max-width:768px)
+{
+   nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+   }
+   .wrapper
+   {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 80%;
+    transform: translateX(100%);
+   }
+   .cart-icon
+   {
+    color: rgb(234, 50, 225);
+   }
+   .cart-icon span
+   {
+    background-color: blue;
+   }
+   .menu-btn
+   {
+    display: block;
+   }
+   .hero-section
+   {
+      height: 75vh;
+   }
+   .poster-section .poster-container
+   {
+      flex-direction: column;
+      padding: 10px;
+   }
+   .poster-section .poster-container .poster-right img{
+      height: 350px;
+   }
+   .contact-section .contact-container{
+      flex-direction: column-reverse;
+   }
+}
+@media(max-width:600px)
+{
+      .hero-section .hero-section h1, .poster-section .poster-container p:last-of-type{
+         font-size: 2.3rem;
+      }
+      .product-gallery
+      {
+         grid-template-columns: repeat(2,1fr);
+         gap: 1px;
+      }
+      .product-gallery .gallery-item  img{
+         height: 150px;
+      }
+   .header h1{
+      font-size: 1.5rem;
+   }
+   .testimonials-section .testimonials-container{
+      grid-template-columns: repeat(1,1fr);
+   }
+   footer .footer-container{
+      grid-template-columns: repeat(1,1fr);
+   }
+   footer .footer-container .newsletter h3{
+      text-align: center;
+   }
+   footer .footer-container .quick-links h3{
+      text-align: center;
+   }
+   footer .footer-container .footer-about .logo{
+      text-align: center;
+   }
+}
